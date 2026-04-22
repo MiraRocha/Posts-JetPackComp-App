@@ -45,3 +45,6 @@ Uso de `suspend functions` no Retrofit e `viewModelScope.launch` no ViewModel pa
 
 ---
 Desenvolvido para aprendizagem de **Android Moderno**. 📱✨
+
+<img width="502" height="936" alt="Captura de ecrã 2026-04-22 091844" src="https://github.com/user-attachments/assets/798fb9c1-482c-4adf-91e1-60c5fc550e2b" />
+
